@@ -1,0 +1,11 @@
+.portfolio-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:30px;
+}
+
+.portfolio-card{
+  height:350px;
+  border-radius:20px;
+  background:linear-gradient(135deg,#1A1A2E,#16213E);
+}
